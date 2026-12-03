@@ -1,4 +1,7 @@
-# Methods and scope, version 0.1
+# Variant-annotation methods (original v0.1 module)
+
+The v0.2 manuscript-analysis commands are documented separately in
+[STUDY_METHODS.md](STUDY_METHODS.md). The boundaries below concern `annotate`/`demo`.
 
 ## Intended use
 

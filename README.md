@@ -4,6 +4,13 @@ A reproducible path from a **variant list** to **traceable database evidence, fi
 
 [中文说明](README.zh-CN.md) · [Methods](docs/METHODS.md) · [Data sources and terms](docs/DATA_SOURCES.md)
 
+**v0.2 adds a separate [manuscript-analysis workflow](analysis/README.md):**
+count/processed-data CUT&Tag analyses, DESeq2/RSEM RNA models, EpiMap integration,
+developmental-reference comparisons, enrichment and experiment-level phenotype
+statistics. See the [coverage audit](docs/STUDY_AUDIT.md) for what was validated on
+real archived data and which current manuscript inputs remain unavailable.
+The original `annotate` command is still the variant-evidence entry point.
+
 The workflow connects variant selection to endogenous editing, chromatin measurements and cellular phenotyping. It was motivated by a KMT2C functional-assessment study: substitutions in the same domain can have different effects, so candidate selection should lead to allele-specific experiments. This software organizes evidence; it has not been clinically validated and does not assign ACMG classifications.
 
 ## What it does

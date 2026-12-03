@@ -22,8 +22,16 @@ def main(argv=None):
     annotate.add_argument("--limit", type=int, default=200)
     example = commands.add_parser("demo", help="Generate a clearly marked synthetic report without network access")
     example.add_argument("--out", required=True)
+    study = commands.add_parser("study", help="Run versioned manuscript analyses from a JSON configuration")
+    study.add_argument("config")
+    study.add_argument("--out", required=True)
     args = parser.parse_args(argv)
     try:
+        if args.command == "study":
+            from .study.runner import run as run_study
+            result = run_study(args.config, args.out)
+            print(f"Study {result['analysis_id']}: {result['status']}; outputs: {args.out}")
+            return 0
         if args.command == "demo":
             manifest = demo(args.out)
         else:
@@ -33,7 +41,7 @@ def main(argv=None):
         print(f"Report: {args.out}/report.html")
         print(f"Annotated {manifest['n_annotated']}/{manifest['n_input_alleles']} alleles; see provenance.json and row warnings for incomplete sources.")
         return 0 if manifest["n_annotated"] == manifest["n_input_alleles"] else 2
-    except (InputError, OSError) as exc:
+    except (InputError, OSError, ValueError, ImportError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
 

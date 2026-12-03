@@ -4,8 +4,8 @@ title: "Chromatin VUS Workflow"
 type: software
 authors:
   - name: "Chromatin VUS Workflow contributors"
-version: 0.1.0
-date-released: 2026-10-16
+version: 0.2.0
+date-released: 2026-12-03
 repository-code: "https://github.com/Xiaoguo-Zheng/chromatin-vus-workflow"
 license: MIT
 abstract: "Traceable multi-source annotation, figures and rule-based experimental follow-up planning for human chromatin-regulator missense SNVs."

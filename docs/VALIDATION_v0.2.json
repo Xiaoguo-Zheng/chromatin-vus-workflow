@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "workflow_version": "0.2.0",
+  "python_tests_passed": 45,
+  "R_checks": {
+    "integer_counts": "passed",
+    "external_spike": "passed",
+    "rsem_tximport": "passed",
+    "wrong_cohort": "rejected_as_expected",
+    "technical_guard": "rejected_as_expected"
+  },
+  "historical_data_replay": "completed",
+  "synthetic_integrated_run": "completed",
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "matplotlib": "3.10.1"
+  },
+  "R": "4.5.3",
+  "DESeq2": "1.50.2",
+  "tximport": "1.34.0",
+  "boundaries": [
+    "Historical RNA has 28 libraries, not current D0 26",
+    "Current D0/D7 experimental input files not verified",
+    "Developmental archived replay starts at per-region overlap flags",
+    "No FASTQ alignment or genotype validation rerun"
+  ]
+}
