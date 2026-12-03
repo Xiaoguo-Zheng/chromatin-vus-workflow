@@ -1,0 +1,32 @@
+{
+  "title": "ChromaVUS: variant annotation and functional genomics workflows for chromatin regulators",
+  "version": "0.2.0",
+  "upload_type": "software",
+  "publication_date": "2026-12-03",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Zheng, Xiaoguo",
+      "affiliation": "International Peace Maternity & Child Health Hospital, School of Medicine, Shanghai Jiao Tong University",
+      "orcid": "0009-0003-3181-7398"
+    }
+  ],
+  "description": "<p>ChromaVUS is a research software workflow for annotating human chromatin-regulator missense variants and analyzing their experimental functional effects. The annotation module accepts GRCh38 VCF, genomic allele tables and versioned coding HGVS, retrieves multi-source evidence, and exports reports, figures, provenance records and rule-based experimental follow-up suggestions.</p><p>Version 0.2.0 adds configurable count/processed-data analyses for CUT&amp;Tag, DESeq2/RSEM RNA-seq, enhancer intersections, EpiMap links, developmental-brain annotations, enrichment, structural C-alpha geometry and experiment-level immunofluorescence statistics. Analyses export source tables and editable vector figures. Inputs, parameters and software versions are recorded.</p><p>The repository includes synthetic demonstrations and a reproducibility audit. Archived KMT2C CUT&amp;Tag and developmental-reference summaries were validated against local source tables. Current-manuscript D0/D7 RNA inputs and some structure and phenotype source files were unavailable; this release does not claim complete FASTQ-to-manuscript reproduction. Experimental data and third-party prediction databases are not included. The software is intended for research and does not assign clinical ACMG classifications.</p>",
+  "keywords": [
+    "chromatin",
+    "variants of uncertain significance",
+    "KMT2C",
+    "CUT&Tag",
+    "RNA-seq",
+    "functional genomics",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Xiaoguo-Zheng/chromatin-vus-workflow",
+      "relation": "isSupplementTo"
+    }
+  ]
+}

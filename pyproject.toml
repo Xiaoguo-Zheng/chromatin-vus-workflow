@@ -5,7 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "chromatin-vus-workflow"
 version = "0.2.0"
-description = "Traceable annotation and experimental follow-up planning for human chromatin-regulator variants"
+description = "ChromaVUS: variant annotation and functional genomics workflows for chromatin regulators"
+authors = [{name = "Xiaoguo Zheng"}]
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"

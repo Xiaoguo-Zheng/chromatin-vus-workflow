@@ -1,4 +1,14 @@
-# Chromatin VUS Workflow
+# ChromaVUS
+
+**Variant annotation and functional genomics workflows for chromatin regulators.**
+
+Author: **Xiaoguo Zheng** ([ORCID](https://orcid.org/0009-0003-3181-7398)).
+International Peace Maternity & Child Health Hospital, School of Medicine,
+Shanghai Jiao Tong University.
+
+ChromaVUS combines *chromatin* and *variants of uncertain significance (VUS)*.
+The repository and Python package use `chromatin-vus-workflow`; the command is
+`chromatin-vus`.
 
 A reproducible path from a **variant list** to **traceable database evidence, figures and an experimental follow-up plan** for human chromatin regulators.
 
@@ -21,7 +31,7 @@ The workflow connects variant selection to endogenous editing, chromatin measure
 - Produces searchable HTML, CSV/JSON tables, PNG/SVG figures, an assay plan and a provenance record with response hashes.
 - Uses an editable **14-gene starter panel**, spanning histone and DNA modification, methylated-DNA binding and chromatin remodeling. It is not an exhaustive chromatin or NDD gene catalogue.
 
-Version 0.1 supports **missense SNVs only**. Indels, CNVs, splice variants and protein-only inputs are reported as unsupported, rather than passed to missense predictors. Upstream services may return missing scores or errors; every input row remains in the output.
+The annotation module supports **missense SNVs only**. Indels, CNVs, splice variants and protein-only inputs are reported as unsupported, rather than passed to missense predictors. Upstream services may return missing scores or errors; every input row remains in the output.
 
 ## Install and run
 

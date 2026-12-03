@@ -7,8 +7,8 @@ import json
 import streamlit as st
 from chromatin_vus.pipeline import run, demo
 
-st.set_page_config(page_title="Chromatin VUS workflow", layout="wide")
-st.title("Chromatin VUS workflow")
+st.set_page_config(page_title="ChromaVUS", layout="wide")
+st.title("ChromaVUS")
 st.write("Upload a GRCh38 missense SNV list to collect evidence and plan functional assays.")
 st.caption("Research workflow · 14-gene starter panel · CSV / TSV / VCF / versioned coding HGVS")
 uploaded = st.file_uploader("Variant list", type=["csv", "tsv", "vcf", "txt"])

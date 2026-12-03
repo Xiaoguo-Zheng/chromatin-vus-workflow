@@ -6,7 +6,7 @@ from .pipeline import run, demo
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Traceable research annotation and assay suggestions for chromatin-regulator missense SNVs.")
+    parser = argparse.ArgumentParser(description="ChromaVUS: variant annotation and functional genomics workflows for chromatin regulators.")
     parser.add_argument("--version", action="version", version=__version__)
     commands = parser.add_subparsers(dest="command", required=True)
     annotate = commands.add_parser("annotate", help="Annotate a human GRCh38 variant list using public services")

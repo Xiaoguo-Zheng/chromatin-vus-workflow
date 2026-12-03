@@ -96,9 +96,9 @@ def write_html(rows, suggestions, manifest, plots, path):
     n_ok = sum(r["status"] == "annotated" for r in rows)
     demo = '<p class="notice">SYNTHETIC DEMO — invented scores and variants; not biological observations.</p>' if manifest.get("synthetic_demo") else ""
     html = """<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chromatin VUS report</title><style>
+<title>ChromaVUS report</title><style>
 body{font-family:system-ui,sans-serif;margin:0;color:#20313c;background:#f5f7f8}main{max-width:1300px;margin:auto;padding:36px 24px}h1{font-size:32px;margin-bottom:8px}h2{margin-top:32px}p{line-height:1.6}.meta{color:#536773}.notice{background:#fff0cc;padding:14px;border-left:4px solid #a26300}.tablewrap{overflow:auto;max-height:600px;background:white}table{border-collapse:collapse;font-size:13px;width:100%}td,th{padding:10px;border-bottom:1px solid #dce5e8;text-align:left;min-width:100px;max-width:360px;overflow-wrap:anywhere}th{position:sticky;top:0;background:#163e50;color:white}input{padding:12px;width:min(95%,500px);margin:10px 0;border:1px solid #9cabb2;border-radius:4px}article{background:white;border-left:3px solid #157d87;padding:18px;margin:12px 0}article p{margin:8px 0}small{overflow-wrap:anywhere}figure{margin:20px 0;background:white;padding:12px}img{max-width:100%;height:auto}a{color:#086d86}code{background:#e6edef;padding:3px}footer{margin-top:36px;font-size:13px;color:#536773}
-</style><main><div class="meta">CHROMATIN VUS WORKFLOW · RESEARCH REPORT</div><h1>From variant evidence to an assay plan</h1>"""
+</style><main><div class="meta">ChromaVUS · RESEARCH REPORT</div><h1>From variant evidence to an assay plan</h1>"""
     html += '<style>td{vertical-align:top}td:nth-child(-n+6){white-space:nowrap}td:nth-last-child(2){min-width:360px}td:nth-last-child(3){min-width:240px}</style>'
     html += demo + f"<p>{n_ok} / {len(rows)} input alleles annotated. Assembly: GRCh38. Run: {e(manifest['created_at'])}.</p>"
     html += "<p>Scores describe model predictions or conservation. They are not measured cellular effects or clinical classifications. NA means unavailable. Research flags use the configured thresholds; this report does not calculate a combined pathogenicity score.</p>"

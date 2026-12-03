@@ -1,11 +1,21 @@
 cff-version: 1.2.0
 message: "Please cite the exact version or commit and the underlying annotation resources."
-title: "Chromatin VUS Workflow"
+title: "ChromaVUS: variant annotation and functional genomics workflows for chromatin regulators"
 type: software
 authors:
-  - name: "Chromatin VUS Workflow contributors"
+  - family-names: "Zheng"
+    given-names: "Xiaoguo"
+    affiliation: "International Peace Maternity & Child Health Hospital, School of Medicine, Shanghai Jiao Tong University"
+    orcid: "https://orcid.org/0009-0003-3181-7398"
 version: 0.2.0
 date-released: 2026-12-03
 repository-code: "https://github.com/Xiaoguo-Zheng/chromatin-vus-workflow"
 license: MIT
-abstract: "Traceable multi-source annotation, figures and rule-based experimental follow-up planning for human chromatin-regulator missense SNVs."
+abstract: "ChromaVUS combines traceable multi-source annotation and experimental follow-up planning for human chromatin-regulator missense variants with configurable CUT&Tag, RNA-seq, enhancer-link, developmental-reference and phenotype analyses. The software exports source tables, vector figures and provenance records. See the reproducibility audit for validated historical analyses and outstanding current-manuscript inputs."
+keywords:
+  - chromatin
+  - variants of uncertain significance
+  - KMT2C
+  - CUT&Tag
+  - RNA-seq
+  - functional genomics

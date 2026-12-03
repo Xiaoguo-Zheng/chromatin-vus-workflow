@@ -26,4 +26,4 @@ The repository contains public example allele identifiers and synthetic test fix
 
 ## Suggested software citation
 
-Chromatin VUS Workflow contributors. *Chromatin VUS Workflow*, version 0.1.0. https://github.com/Xiaoguo-Zheng/chromatin-vus-workflow . Include the exact commit, access date, parameters and annotation-source versions used in the analysis. No paper acceptance status, journal endorsement or software DOI is implied.
+Zheng, X. (2026). *ChromaVUS: variant annotation and functional genomics workflows for chromatin regulators* (version 0.2.0). https://github.com/Xiaoguo-Zheng/chromatin-vus-workflow . Include the exact release or commit, access date, parameters and annotation-source versions used in the analysis. Cite the Zenodo version DOI once the archive is published. No paper acceptance status or journal endorsement is implied.
