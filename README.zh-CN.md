@@ -1,5 +1,7 @@
 # ChromaVUS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24777212.svg)](https://doi.org/10.5281/zenodo.24777212)
+
 **染色质调控因子的变异注释与功能基因组分析工具。**
 
 作者：**Xiaoguo Zheng**（[ORCID](https://orcid.org/0009-0003-3181-7398)）。
@@ -8,6 +10,11 @@ Shanghai Jiao Tong University。
 
 ChromaVUS 由 chromatin（染色质）和 VUS（意义未明变异）组成。
 仓库及 Python 包标识为 `chromatin-vus-workflow`，运行命令为 `chromatin-vus`。
+
+论文引用 v0.2.0 时使用版本 DOI：[10.5281/zenodo.24777212](https://doi.org/10.5281/zenodo.24777212)。
+跨版本的软件 DOI 为 [10.5281/zenodo.24777211](https://doi.org/10.5281/zenodo.24777211)。
+
+推荐引用：Zheng, X. (2026). *ChromaVUS: variant annotation and functional genomics workflows for chromatin regulators* (v0.2.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24777212
 
 **v0.2 新增[论文分析模块](analysis/README.md)**：包括 CUT&Tag、DESeq2/RSEM
 转录组、增强子集合、EpiMap、胎脑匹配背景、富集分析和实验批次层级的免疫荧光统计。

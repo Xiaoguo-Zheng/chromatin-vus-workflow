@@ -1,5 +1,7 @@
 # ChromaVUS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24777212.svg)](https://doi.org/10.5281/zenodo.24777212)
+
 **Variant annotation and functional genomics workflows for chromatin regulators.**
 
 Author: **Xiaoguo Zheng** ([ORCID](https://orcid.org/0009-0003-3181-7398)).
@@ -124,4 +126,8 @@ Tests use synthetic fixtures; CI needs no database access. Contributions should 
 
 Online mode sends variant HGVS queries to Ensembl and genomic allele queries to MyVariant.info. Use inputs you are authorized to submit to those services. This code is MIT-licensed; upstream data and scores have separate terms, including noncommercial restrictions for some predictors. See [data sources](docs/DATA_SOURCES.md) before redistributing annotations or using the workflow commercially.
 
-For a publication, cite the exact release or commit, its settings and accessed source versions, plus the original resources listed in [data sources](docs/DATA_SOURCES.md). This project does not yet have a software DOI.
+For a publication, cite the exact release or commit, its settings and accessed source versions, plus the original resources listed in [data sources](docs/DATA_SOURCES.md).
+
+**Software citation:** Zheng, X. (2026). *ChromaVUS: variant annotation and functional genomics workflows for chromatin regulators* (v0.2.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24777212
+
+The version DOI above identifies the archived v0.2.0 release. The [all-versions DOI](https://doi.org/10.5281/zenodo.24777211) identifies the software across releases; use the version DOI to specify the code used in a paper.

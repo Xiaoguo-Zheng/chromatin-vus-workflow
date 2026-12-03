@@ -8,6 +8,7 @@ authors:
     affiliation: "International Peace Maternity & Child Health Hospital, School of Medicine, Shanghai Jiao Tong University"
     orcid: "https://orcid.org/0009-0003-3181-7398"
 version: 0.2.0
+doi: "10.5281/zenodo.24777212"
 date-released: 2026-12-03
 repository-code: "https://github.com/Xiaoguo-Zheng/chromatin-vus-workflow"
 license: MIT
